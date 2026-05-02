@@ -1,0 +1,155 @@
+body {
+
+font-family: "Segoe UI", sans-serif;
+
+background: #111;
+
+color: #eee;
+
+display: flex;
+
+justify-content: center;
+
+align-items: center;
+
+min-height: 100vh;
+
+}
+
+.container {
+
+background: #1c1c1c;
+
+padding: 40px;
+
+border-radius: 12px;
+
+width: 420px;
+
+box-shadow: 0 0 25px rgba(255,255,255,0.05);
+
+text-align: center;
+
+}
+
+h1 {
+
+margin-bottom: 5px;
+
+}
+
+.subtitle {
+
+font-size: 14px;
+
+color: #aaa;
+
+margin-bottom: 20px;
+
+}
+
+.project-info {
+
+margin-bottom: 25px;
+
+padding: 15px;
+
+background: #161616;
+
+border-radius: 10px;
+
+text-align: right;
+
+}
+
+.project-info h2 {
+
+font-size: 16px;
+
+margin-bottom: 10px;
+
+color: #c9a24d;
+
+}
+
+.project-info p {
+
+margin: 4px 0;
+
+font-size: 14px;
+
+}
+
+.project-info ul {
+
+margin: 5px 0;
+
+padding-right: 18px;
+
+}
+
+.project-info li {
+
+font-size: 14px;
+
+}
+
+select, button {
+
+width: 100%;
+
+padding: 12px;
+
+margin-top: 12px;
+
+border-radius: 8px;
+
+border: none;
+
+font-size: 14px;
+
+}
+
+select {
+
+background: #2a2a2a;
+
+color: white;
+
+}
+
+button {
+
+background: #c9a24d;
+
+color: #111;
+
+font-weight: bold;
+
+cursor: pointer;
+
+}
+
+button:hover {
+
+background: #ddb35a;
+
+}
+
+.box {
+
+margin-top: 20px;
+
+background: #121212;
+
+padding: 15px;
+
+border-radius: 8px;
+
+font-family: monospace;
+
+font-size: 14px;
+
+white-space: pre-line;
+
+}

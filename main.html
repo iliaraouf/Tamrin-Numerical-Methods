@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<title>Numerical Methods Solver</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Numerical Methods Solver</h1>
+<p class="subtitle">حل عددی معادلات غیرخطی</p>
+
+<div class="project-info">
+<h2>مشخصات پروژه</h2>
+
+<p><strong>عنوان:</strong> پروژه میانترم درس محاسبات عددی</p>
+
+<p><strong>استاد:</strong> حمیده ابراهیمی</p>
+
+<p><strong>:نویسندگان</strong></p>
+
+<ul>
+<p>ایلیا حسن زاده رئوف</p>
+<p>امیررضا حسین نژاد</p>
+</ul>
+
+</div>
+
+<select id="method">
+
+<option value="">انتخاب تمرین مورد نظر</option>
+
+<option value="falsePosition">
+مثال 11-2
+</option>
+
+<option value="bisection">
+تمرین 2-2
+</option>
+
+<option value="fixedPoint">
+تمرین 5-2
+</option>
+
+<option value="newton">
+تمرین 6-2
+</option>
+
+</select>
+
+<button onclick="solve()">
+نمایش اطلاعات و حل
+</button>
+
+<div id="problemInfo" class="box"></div>
+
+<div id="output" class="box"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
